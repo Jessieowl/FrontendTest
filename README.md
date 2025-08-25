@@ -4,8 +4,8 @@
 
 2. Склонируйте репозиторий :
    ```bash
-   git clone https://github.com/Jessieowl/testcase.git
-   cd testcase
+   git clone https://github.com/Jessieowl/FrontendTest.git
+   cd FrontendTest
    ```
 
 3. Установите зависимости:
