@@ -1,0 +1,117 @@
+.questionBlock {
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  position: relative;
+
+  h3 {
+    font-size: 1.2rem;
+    color: #000;
+    margin: 0 0 0.5rem 0; 
+  }
+}
+
+.questionType {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  
+  &::before {
+    content: '';
+    border: 2px solid #00ff80;
+    margin-right: 5px;
+  }
+}
+
+.optionsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.optionItem {
+  padding: 0.75rem 0; 
+  border-bottom: 1px solid #eee;
+  
+  &:first-child {
+    margin-top: 10px;
+  }
+  
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background-color: #f8f9fa; 
+    border-radius: 4px;
+  }
+}
+
+.optionLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  gap: 0.75rem; 
+}
+
+.optionInput {
+  width: 18px; 
+  height: 18px;
+  margin: 0; 
+  cursor: pointer;
+
+  &[type="checkbox"] {
+    accent-color: #007bff;
+  }
+
+  &[type="radio"] {
+    accent-color: #007bff;
+  }
+}
+
+.optionText {
+  flex: 1;
+  color: #000; 
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.clearButton {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: #c82333;
+  }
+}
+
+@media (max-width: 768px) {
+  .questionBlock {
+    padding: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .optionItem {
+    padding: 0.5rem 0;
+  }
+
+  .optionLabel {
+    gap: 0.5rem;
+  }
+
+  .clearButton {
+    width: 100%;
+    padding: 0.75rem;
+  }
+}
